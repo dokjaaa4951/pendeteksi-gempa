@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "author": "Prototipe Pendeteksi Gempa",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard-half",
+      "id": "bb1",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 62.3,
+      "left": 8.4,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledM",
+      "top": 104.3,
+      "left": 78.0,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 150.2,
+      "left": 102.6,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledH",
+      "top": 104.3,
+      "left": 164.4,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 150.2,
+      "left": 189.0,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 250,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 20,
+      "left": 345,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 150,
+      "left": 345,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 210,
+      "left": 345,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 392,
+      "left": 320,
+      "attrs": {
+        "pins": "i2c"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:GND.1",
+      "bb1:bn.10",
+      "black",
+      []
+    ],
+    [
+      "uno:5V",
+      "bb1:bp.12",
+      "red",
+      []
+    ],
+    [
+      "uno:3",
+      "bb1:24b.j",
+      "green",
+      []
+    ],
+    [
+      "uno:4",
+      "bb1:15b.j",
+      "magenta",
+      []
+    ],
+    [
+      "uno:5",
+      "bb1:3b.j",
+      "orange",
+      []
+    ],
+    [
+      "bb1:2b.j",
+      "bb1:bn.1",
+      "black",
+      []
+    ],
+    [
+      "bb1:8b.j",
+      "bb1:bn.6",
+      "black",
+      []
+    ],
+    [
+      "bb1:17b.j",
+      "bb1:bn.14",
+      "black",
+      []
+    ],
+    [
+      "bz1:1",
+      "bb1:2b.i",
+      "black",
+      []
+    ],
+    [
+      "bz1:2",
+      "bb1:3b.i",
+      "orange",
+      []
+    ],
+    [
+      "ledM:C",
+      "bb1:8b.i",
+      "black",
+      []
+    ],
+    [
+      "ledM:A",
+      "bb1:9b.i",
+      "magenta",
+      []
+    ],
+    [
+      "r3:1",
+      "bb1:9b.j",
+      "magenta",
+      []
+    ],
+    [
+      "r3:2",
+      "bb1:15b.j",
+      "magenta",
+      []
+    ],
+    [
+      "ledH:C",
+      "bb1:17b.i",
+      "black",
+      []
+    ],
+    [
+      "ledH:A",
+      "bb1:18b.i",
+      "green",
+      []
+    ],
+    [
+      "r2:1",
+      "bb1:18b.j",
+      "green",
+      []
+    ],
+    [
+      "r2:2",
+      "bb1:24b.j",
+      "green",
+      []
+    ],
+    [
+      "servo1:V+",
+      "bb1:bp.24",
+      "red",
+      []
+    ],
+    [
+      "servo1:GND",
+      "bb1:bn.24",
+      "black",
+      []
+    ],
+    [
+      "servo1:PWM",
+      "uno:9",
+      "gold",
+      []
+    ],
+    [
+      "btn1:1.l",
+      "bb1:bp.25",
+      "red",
+      []
+    ],
+    [
+      "btn1:2.l",
+      "uno:2",
+      "purple",
+      []
+    ],
+    [
+      "r1:1",
+      "uno:2",
+      "purple",
+      []
+    ],
+    [
+      "r1:2",
+      "bb1:bn.25",
+      "black",
+      []
+    ],
+    [
+      "lcd1:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd1:GND",
+      "uno:GND.3",
+      "black",
+      []
+    ],
+    [
+      "lcd1:SDA",
+      "uno:A4",
+      "blue",
+      []
+    ],
+    [
+      "lcd1:SCL",
+      "uno:A5",
+      "cyan",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
